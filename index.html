@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071f38">
+  <title>زهر الورد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght...">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div class="moon">☾</div>
+      <div class="brand">
+        <span class="eyebrow">رفيقك اليومي للعبادة</span>
+        <h1>زهر الورد</h1>
+      </div>
+      <button class="theme-button" id="themeButton" aria-label="تغيير المظهر">◐</button>
+    </header>
+
+    <section class="prayer-card" id="nextPrayer">
+      <div>
+        <span class="card-label">الصلاة القادمة</span>
+        <strong id="prayerName">الفجر</strong>
+      </div>
+      <div class="countdown">
+        <span id="hours">04</span>
+        <small>ساعة</small>
+      </div>
+      <div class="countdown">
+        <span id="minutes">23</span>
+        <small>دقيقة</small>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <span>المناسك والعبادات</span>
+        <small>اختر موضع عبادتك</small>
+      </div>
+
+      <div class="grid">
+        <button class="tile featured" data-title="التهجد">
+          <span class="tile-icon">🌙</span>
+          <span><strong>التهجد</strong><small>قيام الليل ودعاؤه</small></span>
+          <b>←</b>
+        </button>
+
+        <button class="tile" data-title="صلاة الفجر">
+          <span class="tile-icon">🌅</span>
+          <span><strong>صلاة الفجر</strong><small>الورد اليومي</small></span>
+          <b>←</b>
+        </button>
+
+        <button class="tile" data-title="أذكار الصباح">
+          <span class="tile-icon">☀️</span>
+          <span><strong>أذكار الصباح</strong><small>حصن الصباح</small></span>
+          <b>←</b>
+        </button>
+
+        <button class="tile" data-title="صلاة الضحى">
+          <span class="tile-icon">🌤</span>
+          <span><strong>صلاة الضحى</strong><small>أشرف الصلاة بعد الفريضة</small></span>
+          <b>←</b>
+        </button>
+
+        <button class="tile" data-title="الفرائض">
+          <span class="tile-icon">🕋</span>
+          <span><strong>الفرائض</strong><small>صلوات اليوم الخمس</small></span>
+          <b>←</b>
+        </button>
+
+        <button class="tile" data-title="السنن الراتبة">
+          <span class="tile-icon">◆</span>
+          <span><strong>السنن الراتبة</strong><small>سنة المصطفى ﷺ</small></span>
+          <b>←</b>
+        </button>
+
+        <button class="tile" data-title="الأوابين">
+          <span class="tile-icon">إ</span>
+          <span><strong>الأوابين</strong><small>الاستغفار والإنابة</small></span>
+          <b>←</b>
+        </button>
+
+        <button class="tile" data-title="الورد القرآني">
+          <span class="tile-icon">۞</span>
+          <span><strong>الورد القرآني</strong><small>تدبر وتلاوة</small></span>
+          <b>←</b>
+        </button>
+
+        <button class="tile" data-title="أذكار المساء">
+          <span class="tile-icon">☾</span>
+          <span><strong>أذكار المساء</strong><small>حصن المساء</small></span>
+          <b>←</b>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <div class="sheet" id="sheet" aria-hidden="true">
+    <div class="sheet-backdrop"></div>
+    <article class="sheet-dialog">
+      <button class="close" id="closeSheet">×</button>
+      <span class="sheet-kicker">وردك اليومي</span>
+      <h2 id="sheetTitle"></h2>
+      <div class="zekr">
+        <p id="sheetText"></p>
+        <button class="counter" id="counter">٠ / ١٠</button>
+      </div>
+    </article>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
